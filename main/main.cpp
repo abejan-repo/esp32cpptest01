@@ -4,6 +4,7 @@
 // quando il pin di input cambia stato, l'output corrispondente cambia stato (
 
 #include "driver/gpio.h"
+#include "esp_attr.h"
 
 extern "C" void app_main(void)
 {
